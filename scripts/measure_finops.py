@@ -1,4 +1,6 @@
-import random, statistics
+import random
+import statistics
+
 
 def simulate(high_risk_only: bool, n: int = 100, seed: int = 42):
     rng = random.Random(seed)
@@ -31,6 +33,7 @@ def simulate(high_risk_only: bool, n: int = 100, seed: int = 42):
         "avg_latency_ms": round(statistics.mean(latencies_ms), 1),
         "p95_latency_ms": round(p95, 1),
     }
+
 
 if __name__ == "__main__":
     before = simulate(False)

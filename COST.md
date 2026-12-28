@@ -82,6 +82,8 @@ Assumes a 2-node `Standard_B2s` (2 vCPU, 4 GB RAM each) node pool running the ch
 
 Measured via `python scripts/measure_finops.py` (100 requests: 70% low-risk, 15% medium-risk, 15% high-risk).
 
+> **Note:** Figures from `scripts/measure_finops.py` come from a deterministic simulation (`seed=42`, 70% low / 15% medium / 15% high risk) rather than a live measurement from the retention agent pipeline.
+
 | Metric | Before (false) | After (true) | Delta |
 | --- | ---: | ---: | ---: |
 | LLM Calls | 100 | 30 | -70 calls (-70.0%) |
